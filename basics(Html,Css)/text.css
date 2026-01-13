@@ -1,0 +1,51 @@
+.font{
+  font-family: Tahoma, sans-serif;
+  font-size: 45px;
+  font-weight: bold;
+}
+.year{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 45px;
+  font-weight: bold;
+  margin: 5px;
+}
+.sale{
+  color: red;
+  margin-top: 0;
+  font-size: 30px;
+}
+.course{
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 0;
+}
+.pro{
+  color: gray;
+  font-size: 20px;
+  margin: 0;
+}
+.p{
+  font-size: 25px;
+  width: 330px;
+}
+.btn{
+  background-color: green;
+  font-size: 20px;
+  color: white;
+  border-radius: 10px;
+ border: none;
+ padding: 17px;
+}
+.center{
+  font-size: 30px;
+  text-align: center;
+}
+.span{
+  font-size: 20px;
+  color: rgb(19, 122, 163);
+  margin-left: 20px;
+}
+.span:hover{
+  text-decoration: underline;
+  cursor: pointer;
+}

@@ -1,0 +1,50 @@
+  .p{
+    font-size:x-large;
+    font:bold;
+    font-weight: 300%;
+  }
+  .money{
+    color: rgb(22, 166, 22);
+    font: bold;
+    font-size: large;
+  }
+  .pp{
+     font-size:x-large;
+    font:bold;
+    font-weight: 300%;
+  }
+  .cart{
+  background-color: rgb(255, 216, 20);
+  color: black;
+  height: 46px;
+  width: 150px;
+  font-size: large;
+  font: bold;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  }
+  .cart:hover{
+    background-color: yellow;
+  }
+  .buy{
+   background-color: rgb(255, 168, 28);
+   color: black;
+  padding-left: 25px;
+  padding-right: 25px;
+  padding-bottom: 15px;
+  padding-top: 15px;
+   font-size: large;
+   font: bold;
+   border-radius: 20px;
+   border: none;
+   margin-left: 12px;
+   cursor: pointer;
+  }
+  .buy:hover{
+    background-color: orange;
+    opacity: 0.7;
+  }
+  .link:hover{
+   color: red;
+  }
